@@ -6,7 +6,6 @@
 [![codecov](https://codecov.io/gh/RumenDamyanov/rust-geolocation/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/rust-geolocation)
 [![crates.io](https://img.shields.io/crates/v/rumenx-geolocation.svg)](https://crates.io/crates/rumenx-geolocation)
 [![docs.rs](https://docs.rs/rumenx-geolocation/badge.svg)](https://docs.rs/rumenx-geolocation)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
 
 `rumenx-geolocation` reads a visitor from headers you already have. Country comes from Cloudflare's `CF-IPCountry`. The connecting address comes from `CF-Connecting-IP`. It also sorts `Accept-Language`, picks a site language from a map you supply, and classifies a user agent into a small set of browsers and devices.
 
