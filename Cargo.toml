@@ -1,0 +1,29 @@
+[package]
+name = "rumenx-geolocation"
+version = "0.1.0-beta.1"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Rumen Damyanov <contact@rumenx.com>"]
+description = "Cloudflare country headers, language negotiation, and a small client hint parser"
+license = "MIT"
+repository = "https://github.com/RumenDamyanov/rust-geolocation"
+homepage = "https://github.com/RumenDamyanov/rust-geolocation"
+readme = "README.md"
+keywords = ["cloudflare", "geolocation", "language", "user-agent", "headers"]
+categories = ["web-programming"]
+include = [
+    "/src/**",
+    "/Cargo.toml",
+    "/Cargo.lock",
+    "/LICENSE.md",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/CODE_OF_CONDUCT.md",
+    "/CONTRIBUTING.md",
+    "/SECURITY.md",
+    "/FUNDING.md",
+    "/Makefile",
+]
+
+[dependencies]
+thiserror = "2"
